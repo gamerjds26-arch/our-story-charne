@@ -6,8 +6,33 @@
 <style>
 :root{--bg:#10090d;--panel:#1a1017;--rose:#e45b79;--soft:#f4dce3;--muted:#c7aeb7}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 50% -10%,#49202e 0,transparent 42%),var(--bg);color:#fff;font-family:Georgia,'Times New Roman',serif;line-height:1.65}a{color:inherit;text-decoration:none}.nav{position:fixed;z-index:5;top:0;left:0;right:0;display:flex;justify-content:center;gap:clamp(12px,3vw,32px);padding:14px 10px;background:#10090dd9;backdrop-filter:blur(12px);font:11px Arial,sans-serif;letter-spacing:1.4px;text-transform:uppercase;color:#e9cbd4}.nav a:hover{color:#ff8ca5}.hero{min-height:94vh;display:grid;place-items:center;text-align:center;padding:110px 22px 70px;position:relative;overflow:hidden}.hero:before,.hero:after{content:'✦';position:absolute;color:#b84a66;opacity:.25;font-size:120px}.hero:before{left:5%;top:22%}.hero:after{right:7%;bottom:15%;font-size:80px}.eyebrow{font:11px Arial,sans-serif;letter-spacing:4px;text-transform:uppercase;color:#e99aaf}.hero h1{font-size:clamp(42px,9vw,88px);line-height:1.05;margin:20px 0;color:#fff;font-weight:normal}.hero h1 span{color:#f0809a;font-style:italic}.hero p{max-width:550px;margin:0 auto 28px;color:#e2cbd2;font-size:18px}.cta{display:inline-block;border:1px solid #b95b73;padding:12px 23px;border-radius:30px;color:#ffe8ee;font:11px Arial,sans-serif;letter-spacing:2px;text-transform:uppercase;transition:.2s}.cta:hover{background:#9e3e59}.heart{color:#ed7893}.section{max-width:1050px;margin:auto;padding:85px 22px}.kicker{text-align:center;color:#e78ba2;font:10px Arial,sans-serif;letter-spacing:4px;text-transform:uppercase}.section h2{text-align:center;font-size:clamp(30px,5vw,48px);font-weight:normal;margin:8px 0 14px}.intro{text-align:center;color:var(--muted);max-width:610px;margin:0 auto 35px}.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}.photo{padding:0;border:1px solid #57303e;background:#21131b;border-radius:9px;overflow:hidden;cursor:pointer;position:relative;aspect-ratio:4/5}.photo img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s;}.photo:hover img{transform:scale(1.05)}.photo:after{content:'♥';position:absolute;right:12px;bottom:8px;color:#fff;text-shadow:0 2px 8px #000}.letter{max-width:760px;margin:auto;padding:clamp(25px,6vw,55px);background:linear-gradient(145deg,#21131c,#160e14);border:1px solid #603344;border-radius:12px;box-shadow:0 20px 70px #0005}.letter p{color:#ead9df;font-size:18px}.letter .sign{color:#f08aa2;font-style:italic;font-size:24px;text-align:right}.reasons{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;max-width:850px;margin:auto}.reason{background:#1b1118;border:1px solid #38212b;border-radius:7px;padding:12px 15px;color:#e8d6dd;font-size:15px}.reason b{color:#e87994;margin-right:9px}.promise{text-align:center;max-width:700px;margin:auto;font-size:clamp(19px,3vw,25px);color:#f0dce3;font-style:italic}.video{max-width:650px;margin:25px auto 0;background:#1b1118;border:1px solid #57303e;border-radius:12px;padding:38px 20px;text-align:center;color:#d9bdc7}.video .play{font-size:42px;color:#ee819b}.footer{text-align:center;padding:35px 20px 55px;color:#a88c97;font-size:13px}.lightbox{display:none;position:fixed;inset:0;background:#080508ed;z-index:10;align-items:center;justify-content:center;padding:20px}.lightbox.open{display:flex}.lightbox img{max-width:95vw;max-height:88vh;border-radius:8px}.close{position:absolute;right:20px;top:12px;border:0;background:none;color:white;font-size:34px;cursor:pointer}
 @media(max-width:650px){.nav{gap:12px;font-size:9px;letter-spacing:.8px}.gallery{grid-template-columns:repeat(2,1fr);gap:9px}.section{padding:65px 16px}.reasons{grid-template-columns:1fr}.hero{min-height:88vh}}
+
+/* Private surprise entrance */
+body.locked{overflow:hidden}
+#love-lock-screen{position:fixed;inset:0;z-index:9999;display:flex;align-items:center;justify-content:center;min-height:100svh;padding:24px;background:radial-gradient(ellipse at 50% 0%,#24131c 0%,#080709 58%,#050506 100%);color:#fff;text-align:center}
+#love-lock-screen .lock-card{width:min(100%,390px);padding:34px 25px}
+#love-lock-screen .lock-icon{font-size:38px;color:#e87994;margin-bottom:18px}
+#love-lock-screen h1{font-size:clamp(30px,8vw,42px);font-weight:normal;line-height:1.15;margin:0 0 12px}
+#love-lock-screen p{color:#cbb8c0;font:14px/1.7 Arial,sans-serif;margin:0 0 25px}
+#love-lock-screen input{display:block;width:100%;height:58px;border:1px solid #704050;border-radius:9px;background:#160f14;color:#fff;text-align:center;font:28px Arial,sans-serif;letter-spacing:12px;padding:0 12px;margin:0 0 14px;outline:none}
+#love-lock-screen input:focus{border-color:#e87994;box-shadow:0 0 0 3px #e8799426}
+#love-lock-screen button{width:100%;border:0;border-radius:30px;padding:16px 20px;background:#a83d5b;color:#fff;font:11px Arial,sans-serif;letter-spacing:2px;text-transform:uppercase;cursor:pointer}
+#love-lock-screen button:active{transform:scale(.99)}
+#love-lock-error{min-height:22px;margin:14px 0 0;color:#ff9bb1;font:12px Arial,sans-serif}
 </style></head>
-<body>
+
+<body class="locked">
+<div id="love-lock-screen" role="dialog" aria-modal="true" aria-labelledby="love-lock-title">
+  <form class="lock-card" id="love-lock-form">
+    <div class="lock-icon" aria-hidden="true">♡</div>
+    <h1 id="love-lock-title">A Little Secret</h1>
+    <p>Our story has a special beginning.<br>Enter the six-digit date to unlock it.</p>
+    <input id="love-lock-code" type="password" inputmode="numeric" pattern="[0-9]{6}" maxlength="6" minlength="6" autocomplete="one-time-code" placeholder="••••••" aria-label="Six-digit password" required>
+    <button type="submit">Unlock Our Story</button>
+    <div id="love-lock-error" role="status" aria-live="polite"></div>
+  </form>
+</div>
+
 <nav class="nav"><a href="#story">Our story</a><a href="#memories">Memories</a><a href="#letter">My letter</a><a href="#reasons">100 reasons</a><a href="#promise">My promise</a></nav>
 <header class="hero"><div><div class="eyebrow">A little world made just for you</div><h1>Hey my beautiful<br><span>Charné</span> <span class="heart">♥</span></h1><p>If I could give you one thing in this world it would be the chance to see yourself through my eyes. Then you would understand just how special you are to me.</p><a class="cta" href="#story">Our story begins here ↓</a></div></header>
 <section class="section" id="story"><div class="kicker">Every moment led me here</div><h2>Our Love Story</h2><p class="intro">It isn't about having a perfect story. It's about having someone who makes every ordinary day feel a little more special. I'm grateful that person is you.</p><div class="letter"><p>Somehow, out of all the people in this world, I got to find you. And ever since, the little moments have meant so much more. The laughs, the silly faces, the hugs, the adventures and even the quiet moments when it's just us.</p><p>I don't know what every chapter ahead will look like, but I know who I want beside me while we write it.</p></div></section>
@@ -20,4 +45,21 @@
 <div class="lightbox" id="lightbox" role="dialog" aria-label="Photo preview"><button class="close" aria-label="Close">×</button><img alt="A memory of us"></div>
 <script>
 const lb=document.getElementById('lightbox');lb.querySelector('.close').onclick=()=>lb.classList.remove('open');lb.onclick=e=>{if(e.target===lb)lb.classList.remove('open')};document.addEventListener('keydown',e=>{if(e.key==='Escape')lb.classList.remove('open')});
+
+const lockForm=document.getElementById('love-lock-form');
+const lockInput=document.getElementById('love-lock-code');
+const lockError=document.getElementById('love-lock-error');
+lockInput.addEventListener('input',()=>{lockInput.value=lockInput.value.replace(/[^0-9]/g,'').slice(0,6);lockError.textContent='';});
+lockForm.addEventListener('submit',e=>{
+  e.preventDefault();
+  if(lockInput.value==='061226'){
+    document.getElementById('love-lock-screen').remove();
+    document.body.classList.remove('locked');
+  }else{
+    lockError.textContent='That date is not quite right. Try again ❤️';
+    lockInput.value='';
+    lockInput.focus();
+  }
+});
+
 </script></body></html>
