@@ -19,16 +19,26 @@ body.locked{overflow:hidden}
 #love-lock-screen button{width:100%;border:0;border-radius:30px;padding:16px 20px;background:#a83d5b;color:#fff;font:11px Arial,sans-serif;letter-spacing:2px;text-transform:uppercase;cursor:pointer}
 #love-lock-screen button:active{transform:scale(.99)}
 #love-lock-error{min-height:22px;margin:14px 0 0;color:#ff9bb1;font:12px Arial,sans-serif}
+
+/* Minimal, plain-black password screen */
+#love-lock-screen{background:#000!important;color:#fff!important}
+#love-lock-screen .lock-card{padding:24px 20px}
+#love-lock-screen h1{font:normal 20px/1.5 Arial,sans-serif;letter-spacing:0;margin:0 0 12px;color:#fff}
+#love-lock-screen p{font:14px/1.6 Arial,sans-serif;color:#bdbdbd;margin:0 0 22px}
+#love-lock-screen input{height:52px;border:1px solid #555;border-radius:3px;background:#000;color:#fff;font:22px Arial,sans-serif;letter-spacing:10px;box-shadow:none}
+#love-lock-screen input:focus{border-color:#aaa;box-shadow:none}
+#love-lock-screen button{border:1px solid #777;border-radius:3px;background:#111;color:#fff;font:12px Arial,sans-serif;letter-spacing:1px;text-transform:none;padding:14px 20px}
+#love-lock-screen button:active{background:#222;transform:none}
+#love-lock-error{color:#ccc}
 </style></head>
 
 <body class="locked">
 <div id="love-lock-screen" role="dialog" aria-modal="true" aria-labelledby="love-lock-title">
   <form class="lock-card" id="love-lock-form">
-    <div class="lock-icon" aria-hidden="true">♡</div>
-    <h1 id="love-lock-title">A Little Secret</h1>
-    <p>Our story has a special beginning.<br>Enter the six-digit date to unlock it.</p>
-    <input id="love-lock-code" type="password" inputmode="numeric" pattern="[0-9]{6}" maxlength="6" minlength="6" autocomplete="one-time-code" placeholder="••••••" aria-label="Six-digit password" required>
-    <button type="submit">Unlock Our Story</button>
+    <h1 id="love-lock-title">Enter the date when it all began</h1>
+    <p>Enter the six-digit date to continue.</p>
+    <input id="love-lock-code" type="password" inputmode="numeric" pattern="[0-9]{6}" maxlength="6" minlength="6" autocomplete="one-time-code" aria-label="Six-digit date" required>
+    <button type="submit">Continue</button>
     <div id="love-lock-error" role="status" aria-live="polite"></div>
   </form>
 </div>
